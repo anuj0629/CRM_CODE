@@ -1,0 +1,43 @@
+# --- Secrets: never commit real credentials ---
+.env
+.env.*
+!.env.example
+
+# --- Portable runtimes, caches, temp (recreated by scripts/setup.ps1) ---
+.tools/
+.cache/
+.tmp/
+
+# --- Python ---
+backend/.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+coverage.xml
+
+# --- Node / frontend ---
+node_modules/
+frontend/dist/
+frontend/coverage/
+frontend/test-results/
+frontend/playwright-report/
+frontend/blob-report/
+
+# --- Local data (copy deliberately when migrating; see the Migration Guide in CRM_DOCUMENT) ---
+database/*.db
+database/*.db-journal
+database/*.db-wal
+database/*.db-shm
+database/backups/
+
+
+# --- OS / editor ---
+Thumbs.db
+.DS_Store
+*.log
+.vscode/*
+!.vscode/extensions.json

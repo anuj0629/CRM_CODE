@@ -1,0 +1,83 @@
+{
+  "description": "Synthetic demo WooCommerce store for StoreLink CRM. All people and data are fictional.",
+  "anchor_date": "2026-12-01",
+  "generated_by": "database/seed/generate_demo_data.py",
+  "products": [
+    {
+      "id": 11,
+      "name": "Trail Backpack 30L",
+      "sku": "BAG-TRAIL-30",
+      "price": "89.00"
+    },
+    {
+      "id": 12,
+      "name": "Insulated Bottle 750ml",
+      "sku": "BTL-INS-750",
+      "price": "24.50"
+    },
+    {
+      "id": 13,
+      "name": "Merino Wool Socks (2-pack)",
+      "sku": "SCK-MER-2",
+      "price": "19.90"
+    },
+    {
+      "id": 14,
+      "name": "Camping Lantern",
+      "sku": "LNT-CAMP",
+      "price": "34.00"
+    },
+    {
+      "id": 15,
+      "name": "Packable Rain Jacket",
+      "sku": "JKT-RAIN",
+      "price": "119.00"
+    },
+    {
+      "id": 16,
+      "name": "Trekking Poles (pair)",
+      "sku": "POL-TREK",
+      "price": "59.00"
+    },
+    {
+      "id": 17,
+      "name": "Compact Stove",
+      "sku": "STV-CMP",
+      "price": "45.00"
+    },
+    {
+      "id": 18,
+      "name": "Sleeping Bag 3-Season",
+      "sku": "SLP-3S",
+      "price": "139.00"
+    },
+    {
+      "id": 19,
+      "name": "Headlamp 400lm",
+      "sku": "HLP-400",
+      "price": "29.00"
+    },
+    {
+      "id": 20,
+      "name": "First Aid Kit",
+      "sku": "FAK-STD",
+      "price": "22.00"
+    },
+    {
+      "id": 21,
+      "name": "Quick-dry Towel",
+      "sku": "TWL-QD",
+      "price": "17.50"
+    },
+    {
+      "id": 22,
+      "name": "Hiking Boots",
+      "sku": "BOT-HIKE",
+      "price": "149.00"
+    }
+  ],
+  "counts": {
+    "customers": 40,
+    "orders": 100
+  }
+}
