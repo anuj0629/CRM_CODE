@@ -27,6 +27,7 @@ sign-in accounts (they're also in `.env`).
 | Production-style (one port) | `powershell -ExecutionPolicy Bypass -File scripts\start-prod.ps1` | http://127.0.0.1:8000 |
 | API docs (Swagger) | (either mode) | `/api/docs` |
 | Database backup | `powershell -ExecutionPolicy Bypass -File scripts\backup-db.ps1` | `database\backups\` |
+| Accounts and passwords | `powershell -ExecutionPolicy Bypass -File scripts\manage-users.ps1 list` (also `add`, `set-password`, `set-role`, `deactivate`, `activate`) | |
 
 ## Configuration (`.env`)
 
@@ -61,7 +62,7 @@ Copy `.env.example` to `.env` (setup does this). The main settings:
 
 ```
 backend/            FastAPI app (Python 3.14): api/v1 → services → domain; models, integrations/woocommerce, ai
-  tests/            pytest: unit + integration (155 tests, 95% coverage)
+  tests/            pytest: unit + integration (161 tests, 95% coverage)
 frontend/           React 19 + TypeScript + Vite + Tailwind
   tests/            Vitest unit tests, Playwright e2e tests, MSW mocks
 database/
@@ -82,7 +83,7 @@ Exact versions are pinned in `backend/requirements*.txt` and `frontend/package-l
 ```bat
 test.cmd -E2E
 ```
-The latest run passed everything: ruff and ESLint clean, `tsc` with 0 errors, **155 backend tests (95% coverage),
+The latest run passed everything: ruff and ESLint clean, `tsc` with 0 errors, **161 backend tests (95% coverage),
 21 frontend tests and 7 end-to-end tests**.
 
 ## Limitations
